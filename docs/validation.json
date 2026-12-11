@@ -1,0 +1,74 @@
+{
+  "status": "verified_release_candidate",
+  "public_version": "1.0.0",
+  "reference_game": {
+    "title_id": "CUSA01113",
+    "app_version": "01.00",
+    "installer_gate": "Exact decompressed SHA256 and length for every selected original entry; whole archive/executable hash is not mandatory."
+  },
+  "tested_port": {
+    "repository": "LucaPazienza/gravityrush_pc",
+    "release": "0.1.15",
+    "bundled_python": "3.15; --script dispatch and Tk availability verified from installed package/source",
+    "installer_fixture_interpreter": "3.12.10"
+  },
+  "binary_deltas": {
+    "count": 34,
+    "total_bytes": 97239687,
+    "all_reconstructed_bytes_and_sha256_exact": true,
+    "all_34_written_to_private_staging_and_verified": true
+  },
+  "real_archive_validation": {
+    "archives_rebuilt_and_readback_verified": 5,
+    "all_selected_output_entries_exact": 34,
+    "all_untouched_stored_entry_streams_exact": true,
+    "all_original_archive_sha256_unchanged": true,
+    "rebuilt_archives_tested_sequentially_and_removed": true
+  },
+  "fixture_tests": {
+    "total": 17,
+    "passed": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "skip_reasons": [
+      "Filesystem does not support hardlinks"
+    ],
+    "coverage": [
+      "Delta growth/shrink/empty, wrong source, corrupt/trailing/forged delta rejection",
+      "PSARC byte-exact no-op and untouched compressed-stream/metadata preservation",
+      "Prevalidation before destination creation, path traversal and duplicate rejection",
+      "Isolated copy and hardlink-or-copy fallback",
+      "Rollback after copy, after archive build and before commit",
+      "Destination race preserves recipient folder",
+      "Uninstall preserves unlisted saves/settings and modified files",
+      "Receipt path escape rejected before deletion"
+    ]
+  },
+  "independent_headless_checks": {
+    "original_save_and_all_profile_selections_preserved": true,
+    "generated_unicode_and_bang_path_cmd_has_correct_codepage_prelude": true,
+    "launch_guard_blocks_before_profile_write_or_executable_start": true,
+    "uninstall_guard_blocks_before_file_deletion": true
+  },
+  "scope_limits": {
+    "installer_GUI_launched": false,
+    "fresh_full_production_isolated_install_run": false,
+    "reason": "All five actual archive rebuilds were tested sequentially because a simultaneous full game copy exceeded safe workspace disk headroom. Full transaction/copy/rollback/uninstall paths were exercised with synthetic archives.",
+    "native_game_or_launcher_executed_for_these_installer_tests": false,
+    "original_game_or_D_drive_written": false
+  },
+  "public_package": {
+    "raw_game_archives_assets_saves_or_runtime_binaries_included": false,
+    "absolute_author_machine_paths_in_manifest_or_code": false
+  },
+  "code_sha256": {
+    "patcher.py": "9bf6d91158fb6bc0a667002610fc6765ec0bd2139c6747b951b9eef36fd669a1",
+    "delta.py": "182dadd44f645def80a799dd9a7c3e1fe9cd668b933fcaa64d8f7adaa8cb6af9",
+    "psarc.py": "36543a205f49e1b28239f9e475f066d21e2f1fd626ea2ef6d4a460948349b1f8",
+    "build_bundle.py": "265ae62a3ef4c87ba40a5e43a6de291eed30e98a1891ac485bf7301f71363427",
+    "Install.cmd": "969f61037389e5c819d08d67ff0ce033b9927f139f58c6f73131ce3369832ecb",
+    "bootstrap.ps1": "3a4d63db04b6734ed555b42a52c91d1942db408506b12ac81e741056e6319d35",
+    "tests/test_patcher.py": "3e5e3fe4ba6b4d973d11a24a59b97dff083f811c9ac8688f08febaec97edcb1b"
+  }
+}
