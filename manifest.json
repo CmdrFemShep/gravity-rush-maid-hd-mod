@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "kat-maid-hd",
   "name": "Gravity Rush Maid HD Mod",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "delta_format": "grmdlt1-xor-zlib",
   "game": {
     "title_id": "CUSA01113",

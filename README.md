@@ -2,7 +2,7 @@
 
 A custom maid outfit for Kat, matching maid artwork, and sharper costume selection portraits for **Gravity Rush Remastered's native Windows PC port**.
 
-[**Download v1.0.0**](https://github.com/CmdrFemShep/gravity-rush-maid-hd-mod/releases/latest) · [Screenshot gallery & setup](https://cmdrfemshep.github.io/gravity-rush-maid-hd-mod/) · [Native PC port](https://github.com/LucaPazienza/gravityrush_pc)
+[**Download v1.0.1**](https://github.com/CmdrFemShep/gravity-rush-maid-hd-mod/releases/latest) · [Screenshot gallery & setup](https://cmdrfemshep.github.io/gravity-rush-maid-hd-mod/) · [Native PC port](https://github.com/LucaPazienza/gravityrush_pc)
 
 ![The custom maid outfit in game](docs/images/maid-outfit-front.jpg)
 
@@ -28,7 +28,7 @@ The project is often described as a recomp/native PC port. Use the upstream repo
 
 ## Install
 
-1. Close Gravity Rush. Download the **GravityRush-Maid-HD-Mod-v1.0.0.zip** asset from [Releases](https://github.com/CmdrFemShep/gravity-rush-maid-hd-mod/releases/latest), then extract the entire ZIP to a writable folder. The automatic GitHub “Source code” ZIP is for development.
+1. Close Gravity Rush. Download the **GravityRush-Maid-HD-Mod-v1.0.1.zip** asset from [Releases](https://github.com/CmdrFemShep/gravity-rush-maid-hd-mod/releases/latest), then extract the entire ZIP to a writable folder. The automatic GitHub “Source code” ZIP is for development.
 2. Double-click **Install.cmd**. If asked, select the existing **Gravity Rush Launcher.exe** from your native PC port installation. Its bundled Python runs the patcher; a separate Python installation is not needed.
 3. Check the detected original game folder, or select the folder containing `eboot.bin` and the `arc` directory. Use **Verify source**, then **Install isolated copy**.
 4. Use **Launch mod** in the patcher to play. Select the maid costume normally in the game; the mod does not unlock costumes or change progression.
@@ -57,7 +57,7 @@ These are in-game screenshots supplied by the creator, showing the outfit and ar
 
 The installer and delta format are supplied as readable source. The manifest identifies each archive entry, its required original hash, and its reconstructed output hash. Changes are distributed as binary patches rather than complete game archives. See the [mod format and builder guide](docs/MOD-FORMAT.md) to package future mods. Future bundles must use their own ID and exact asset fingerprints; incompatible overlapping changes are rejected rather than guessed.
 
-Release checks reconstructed all 34 changed assets exactly and rebuilt/read back all five real archives, preserving untouched entries. Installer fixtures cover validation, failure rollback and save-safe removal: 16 passed, with one hard-link test skipped because the test filesystem did not support it. Archive tests ran sequentially; the new installer GUI and a simultaneous full production install were not run during release preparation. The completed outfit was separately tested in game and approved. See the [validation record](docs/validation.json).
+Release checks reconstructed all 34 changed assets exactly and rebuilt/read back all five real archives, preserving untouched entries. Installer fixtures cover validation, failure rollback and save-safe removal: 16 passed, with one hard-link test skipped because the test filesystem did not support it. The corrected installer also passed GUI construction and backend install, verify, rollback and uninstall checks through the port's actual bundled Python 3.15. No game was started by those checks. Real archive tests ran sequentially; a simultaneous full production install was not run during release preparation. The completed outfit was separately tested in game and approved. See the [validation record](docs/validation.json).
 
 Developers can run the synthetic tests with Python 3.12+:
 

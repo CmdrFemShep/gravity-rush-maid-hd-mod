@@ -13,7 +13,6 @@ import stat
 import subprocess
 import sys
 import threading
-import uuid
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -196,7 +195,7 @@ def install(source, destination, manifest_path=HERE / 'manifest.json', *, port=N
     required += sum(a['patched']['bytes'] for a in manifest['assets']) + 256 * 1024 * 1024
     if shutil.disk_usage(destination.parent).free < required:
         raise ValueError(f'Not enough free space. Allow approximately {required // (1024**3) + 1} GB.')
-    token = uuid.uuid4().hex
+    token = os.urandom(16).hex()
     stage = destination.parent / ('.' + destination.name + '.build-' + token)
     stage.mkdir()
     marker = stage / STATE / 'build.json'
@@ -398,7 +397,6 @@ def launch(target):
 
 def gui(manifest_path):
     import tkinter as tk
-    from tkinter import ttk, filedialog, messagebox
     root = tk.Tk()
     root.title('Maid HD Mod Installer')
     root.geometry('900x580')
@@ -410,20 +408,26 @@ def gui(manifest_path):
     target = tk.StringVar(value=choices.get('target', ''))
     if not target.get() and source.get():
         p = Path(source.get()); target.set(str(p.with_name(p.name + '-maid-hd-' + manifest['version'])))
-    ttk.Label(root, text=manifest.get('name', manifest['id']) + '  ' + manifest['version'], font=('', 16)).pack(anchor='w', padx=16, pady=12)
-    ttk.Label(root, text='Build a separate patched game copy. Your original game and save directory stay in place.').pack(anchor='w', padx=16)
+    # The supported port bundles base tkinter, but not every optional Python
+    # Tk submodule (notably ttk). Use base widgets and Tk's native dialogs.
+    def dialog(kind, title, message):
+        return str(root.tk.call('tk_messageBox', '-parent', root._w,
+                                '-type', 'yesno' if kind == 'question' else 'ok',
+                                '-icon', kind, '-title', title, '-message', message))
+    tk.Label(root, text=manifest.get('name', manifest['id']) + '  ' + manifest['version'], font=('Segoe UI', 16)).pack(anchor='w', padx=16, pady=12)
+    tk.Label(root, text='Build a separate patched game copy. Your original game and save directory stay in place.').pack(anchor='w', padx=16)
     for label, variable in [('Original game folder', source), ('New patched game folder', target), ('Existing PC port folder', port)]:
-        row = ttk.Frame(root); row.pack(fill='x', padx=16, pady=7)
-        ttk.Label(row, text=label, width=24).pack(side='left')
-        ttk.Entry(row, textvariable=variable).pack(side='left', fill='x', expand=True)
+        row = tk.Frame(root); row.pack(fill='x', padx=16, pady=7)
+        tk.Label(row, text=label, width=24).pack(side='left')
+        tk.Entry(row, textvariable=variable).pack(side='left', fill='x', expand=True)
         def browse(v=variable):
-            selected = filedialog.askdirectory(parent=root)
+            selected = str(root.tk.call('tk_chooseDirectory', '-parent', root._w, '-mustexist', '1'))
             if selected:
                 if v is target:
                     v.set(str(Path(selected) / ('GravityRush-Maid-HD-' + manifest['version'])))
                 else:
                     v.set(selected)
-        ttk.Button(row, text='Choose parent' if variable is target else 'Browse', command=browse).pack(side='left', padx=6)
+        tk.Button(row, text='Choose parent' if variable is target else 'Browse', command=browse).pack(side='left', padx=6)
     text = tk.Text(root, height=15, wrap='word'); text.pack(fill='both', expand=True, padx=16, pady=8)
     events = queue.Queue(); buttons = []; busy = [False]
     def log(value): events.put(('log', str(value)))
@@ -439,10 +443,10 @@ def gui(manifest_path):
         write_json(local_choices(), {'source': s, 'target': t, 'port': p})
         task(lambda: install(s, t, manifest_path, port=p, progress=log))
     def do_uninstall():
-        if messagebox.askyesno('Remove isolated mod', 'Remove only managed mod files from the selected patched folder? Unlisted/modified files and external saves are kept.', parent=root):
+        if dialog('question', 'Remove isolated mod', 'Remove only managed mod files from the selected patched folder? Unlisted/modified files and external saves are kept.') == 'yes':
             t = target.get()
             task(lambda: uninstall(t))
-    row = ttk.Frame(root); row.pack(padx=16, pady=10)
+    row = tk.Frame(root); row.pack(padx=16, pady=10)
     def do_verify():
         s = source.get()
         task(lambda: verify_source(s, manifest, Path(manifest_path).parent, log))
@@ -457,7 +461,7 @@ def gui(manifest_path):
                ('Install isolated copy', do_install), ('Verify installed', do_verify_install), ('Launch mod', do_launch),
                ('Uninstall isolated copy', do_uninstall)]
     for label, command in actions:
-        b = ttk.Button(row, text=label, command=command); b.pack(side='left', padx=4); buttons.append(b)
+        b = tk.Button(row, text=label, command=command); b.pack(side='left', padx=4); buttons.append(b)
     def poll():
         try:
             while True:
@@ -466,12 +470,12 @@ def gui(manifest_path):
                 if kind in ('done', 'error'):
                     busy[0] = False
                     for b in buttons: b.configure(state='normal')
-                    if kind == 'error': messagebox.showerror('Maid HD Mod', value, parent=root)
+                    if kind == 'error': dialog('error', 'Maid HD Mod', value)
         except queue.Empty: pass
         root.after(100, poll)
     def close():
         if busy[0]:
-            messagebox.showinfo('Operation running', 'Keep this window open until the current operation finishes. Your original game is not being changed.', parent=root)
+            dialog('info', 'Operation running', 'Keep this window open until the current operation finishes. Your original game is not being changed.')
         else:
             root.destroy()
     root.protocol('WM_DELETE_WINDOW', close)
