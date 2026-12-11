@@ -63,6 +63,8 @@ Use actual existing entry names and your own legally obtained source data. Copy 
 
 A normal Python 3.12+ interpreter can also run the builder. The bundled-launcher command avoids a separate Python installation. The builder emits only `manifest.json` and `deltas`, verifies each delta by reconstruction, and refuses to overwrite a nonempty delta directory. Never place your source game, raw modified assets or private authoring metadata inside the public bundle.
 
+The packaged port includes a subset of Python's standard library. Version1.0.1 uses smoke-tested imports, base `tkinter` widgets and Tk's native dialogs; it does not require `uuid` or optional Python Tk submodules. Test changes through the actual launcher's `--script` role as well as a desktop Python interpreter.
+
 ## Installation and removal
 
 The installer creates a new isolated game folder, linking eligible unchanged game files when possible and copying them when links are unavailable. Changed archives are always separate rebuilt files. A private receipt records managed file hashes. A failed build removes only its own marked temporary directory; the source remains untouched.

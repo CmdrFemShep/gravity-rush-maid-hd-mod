@@ -1,6 +1,6 @@
 {
-  "status": "verified_release_candidate",
-  "public_version": "1.0.0",
+  "status": "verified_v1_0_1_bundled_runtime_hotfix",
+  "public_version": "1.0.1",
   "reference_game": {
     "title_id": "CUSA01113",
     "app_version": "01.00",
@@ -9,7 +9,7 @@
   "tested_port": {
     "repository": "LucaPazienza/gravityrush_pc",
     "release": "0.1.15",
-    "bundled_python": "3.15; --script dispatch and Tk availability verified from installed package/source",
+    "bundled_python": "Actual Python3.15.0 executed: complete core imports, hidden GUI construction, fixture installation/repack/rollback/uninstall and launch-profile preparation passed.",
     "installer_fixture_interpreter": "3.12.10"
   },
   "binary_deltas": {
@@ -52,23 +52,63 @@
     "uninstall_guard_blocks_before_file_deletion": true
   },
   "scope_limits": {
-    "installer_GUI_launched": false,
     "fresh_full_production_isolated_install_run": false,
     "reason": "All five actual archive rebuilds were tested sequentially because a simultaneous full game copy exceeded safe workspace disk headroom. Full transaction/copy/rollback/uninstall paths were exercised with synthetic archives.",
-    "native_game_or_launcher_executed_for_these_installer_tests": false,
-    "original_game_or_D_drive_written": false
+    "original_game_or_D_drive_written": false,
+    "existing_launcher_executed_for_hidden_smoke": true,
+    "installer_GUI_constructed_hidden": true,
+    "persistent_GUI_left_open": false,
+    "native_game_runtime_executed": false
   },
   "public_package": {
     "raw_game_archives_assets_saves_or_runtime_binaries_included": false,
     "absolute_author_machine_paths_in_manifest_or_code": false
   },
   "code_sha256": {
-    "patcher.py": "9bf6d91158fb6bc0a667002610fc6765ec0bd2139c6747b951b9eef36fd669a1",
+    "patcher.py": "bd24b6ee9efbb17ff4900c08b1f17731278fdbce8c28149452608db941c1a9f4",
     "delta.py": "182dadd44f645def80a799dd9a7c3e1fe9cd668b933fcaa64d8f7adaa8cb6af9",
     "psarc.py": "36543a205f49e1b28239f9e475f066d21e2f1fd626ea2ef6d4a460948349b1f8",
     "build_bundle.py": "265ae62a3ef4c87ba40a5e43a6de291eed30e98a1891ac485bf7301f71363427",
     "Install.cmd": "969f61037389e5c819d08d67ff0ce033b9927f139f58c6f73131ce3369832ecb",
     "bootstrap.ps1": "3a4d63db04b6734ed555b42a52c91d1942db408506b12ac81e741056e6319d35",
     "tests/test_patcher.py": "3e5e3fe4ba6b4d973d11a24a59b97dff083f811c9ac8688f08febaec97edcb1b"
-  }
+  },
+  "hotfix": {
+    "previous_version": "1.0.0",
+    "code_only": true,
+    "all_34_game_asset_deltas_unchanged": true,
+    "removed_optional_dependencies": [
+      "uuid",
+      "tkinter.ttk",
+      "tkinter.filedialog",
+      "tkinter.messagebox"
+    ],
+    "replacement": "os.urandom install tokens; base tkinter widgets and native Tcl/Tk dialogs"
+  },
+  "actual_bundled_runtime_smoke": {
+    "status": "PASS",
+    "python": "3.15.0 (tags/v3.15.0:d220409, Oct  9 2026, 11:55:56) [MSC v.1951 64 bit (AMD64)]",
+    "checks": {
+      "all_core_and_lazy_GUI_imports": true,
+      "win32_runtime_snapshot_is_boolean": true,
+      "real_backend_fixture_install_repack_and_verify": true,
+      "os_urandom_install_token": true,
+      "headless_launch_profile_preserves_user_controls_graphics_and_selections": true,
+      "backend_rollback": true,
+      "backend_uninstall_preserves_unlisted_save": true,
+      "wrong_preimage_rejected": true,
+      "GUI_constructs_all_five_actions_hidden": true
+    },
+    "GUI_action_count": 5,
+    "native_dialog_commands": {
+      "tk_chooseDirectory": true,
+      "tk_messageBox": true
+    },
+    "all_windows_hidden_and_destroyed": true,
+    "exact_bootstrap_tested_from_space_and_unicode_path": true,
+    "game_runtime_executed": false,
+    "persistent_GUI_left_open": false
+  },
+  "manifest_sha256": "cdbd90c9ff4ec5920cf25b3f8003a92f44d1ecd3b913cdae00008daf3db611a8",
+  "frozen": true
 }

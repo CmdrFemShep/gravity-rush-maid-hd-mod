@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "version": "1.0.1",
+  "python": "3.15.0 (tags/v3.15.0:d220409, Oct  9 2026, 11:55:56) [MSC v.1951 64 bit (AMD64)]",
+  "checks": {
+    "all_core_and_lazy_GUI_imports": true,
+    "win32_runtime_snapshot_is_boolean": true,
+    "real_backend_fixture_install_repack_and_verify": true,
+    "os_urandom_install_token": true,
+    "headless_launch_profile_preserves_user_controls_graphics_and_selections": true,
+    "backend_rollback": true,
+    "backend_uninstall_preserves_unlisted_save": true,
+    "wrong_preimage_rejected": true,
+    "GUI_constructs_all_five_actions_hidden": true
+  },
+  "widget_texts": [
+    "Gravity Rush Maid HD Mod  1.0.1",
+    "Build a separate patched game copy. Your original game and save directory stay in place.",
+    "Original game folder",
+    "Browse",
+    "New patched game folder",
+    "Choose parent",
+    "Existing PC port folder",
+    "Browse",
+    "Verify source",
+    "Install isolated copy",
+    "Verify installed",
+    "Launch mod",
+    "Uninstall isolated copy"
+  ],
+  "native_Tk_commands": {
+    "tk_chooseDirectory": true,
+    "tk_messageBox": true
+  },
+  "game_executed": false,
+  "persistent_GUI_left_open": false,
+  "bootstrap_script_byte_identical_to_release": true,
+  "bootstrap_directory_spaces_and_unicode": true,
+  "code_sha256": {
+    "patcher.py": "bd24b6ee9efbb17ff4900c08b1f17731278fdbce8c28149452608db941c1a9f4",
+    "delta.py": "182dadd44f645def80a799dd9a7c3e1fe9cd668b933fcaa64d8f7adaa8cb6af9",
+    "psarc.py": "36543a205f49e1b28239f9e475f066d21e2f1fd626ea2ef6d4a460948349b1f8",
+    "build_bundle.py": "265ae62a3ef4c87ba40a5e43a6de291eed30e98a1891ac485bf7301f71363427",
+    "Install.cmd": "969f61037389e5c819d08d67ff0ce033b9927f139f58c6f73131ce3369832ecb",
+    "bootstrap.ps1": "3a4d63db04b6734ed555b42a52c91d1942db408506b12ac81e741056e6319d35",
+    "tests/test_patcher.py": "3e5e3fe4ba6b4d973d11a24a59b97dff083f811c9ac8688f08febaec97edcb1b"
+  }
+}
