@@ -1,0 +1,26 @@
+[
+  {
+    "name": "dialogue-art.jpg",
+    "width": 1600,
+    "height": 900,
+    "sha256": "6b98e984e11878cecd045d03dcdfef75cc8c01a6ad515691b32fb2100f6a793d"
+  },
+  {
+    "name": "maid-outfit-front.jpg",
+    "width": 1600,
+    "height": 900,
+    "sha256": "0538e29529c380fc469650b9abae5a3703a4d8ab3031a22700f71540826628c5"
+  },
+  {
+    "name": "maid-outfit-back.jpg",
+    "width": 1600,
+    "height": 900,
+    "sha256": "e1d81cb5456576bb0262ed4b263a47515a9f8a283db496936d7f7f14c4d2bcc5"
+  },
+  {
+    "name": "hd-outfit-picker.jpg",
+    "width": 1600,
+    "height": 900,
+    "sha256": "3937a96a1dd31f02731bd5146ca43acdff0ace11e88eeb7409fb69a642230e7b"
+  }
+]
