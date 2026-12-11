@@ -55,7 +55,15 @@ These are in-game screenshots supplied by the creator, showing the outfit and ar
 
 ## Patcher source & future mods
 
-The installer and delta format are supplied as readable source. The manifest identifies each archive entry, its required original hash, and its reconstructed output hash. Changes are distributed as binary patches rather than complete game archives. See the included patcher source and tests for the format and validation behavior. Future bundles must use their own ID and exact asset fingerprints; incompatible overlapping changes are rejected rather than guessed.
+The installer and delta format are supplied as readable source. The manifest identifies each archive entry, its required original hash, and its reconstructed output hash. Changes are distributed as binary patches rather than complete game archives. See the [mod format and builder guide](docs/MOD-FORMAT.md) to package future mods. Future bundles must use their own ID and exact asset fingerprints; incompatible overlapping changes are rejected rather than guessed.
+
+Release checks reconstructed all 34 changed assets exactly and rebuilt/read back all five real archives, preserving untouched entries. Installer fixtures cover validation, failure rollback and save-safe removal: 16 passed, with one hard-link test skipped because the test filesystem did not support it. Archive tests ran sequentially; the new installer GUI and a simultaneous full production install were not run during release preparation. The completed outfit was separately tested in game and approved. See the [validation record](docs/validation.json).
+
+Developers can run the synthetic tests with Python 3.12+:
+
+```text
+python -B -m unittest discover -s tests -v
+```
 
 ## Credits & license
 

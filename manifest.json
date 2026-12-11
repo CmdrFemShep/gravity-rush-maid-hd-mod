@@ -1,0 +1,599 @@
+{
+  "schema": 1,
+  "id": "kat-maid-hd",
+  "name": "Gravity Rush Maid HD Mod",
+  "version": "1.0.0",
+  "delta_format": "grmdlt1-xor-zlib",
+  "game": {
+    "title_id": "CUSA01113",
+    "app_version": "01.00",
+    "required_files": [
+      "eboot.bin"
+    ],
+    "compatibility": "All selected original resource fingerprints must match; whole-archive and executable hashes are not required."
+  },
+  "tested_port": {
+    "repository": "LucaPazienza/gravityrush_pc",
+    "release": "0.1.15"
+  },
+  "assets": [
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gfx1/kit09_base.gfx",
+      "original": {
+        "bytes": 601728,
+        "sha256": "1f568ef7b991bdd6d8fc1c7b46550d4f174504afeb004074b4dd39ec957a0976"
+      },
+      "patched": {
+        "bytes": 1289088,
+        "sha256": "c2222397ccfd1638c62f2a0f13f8159cebb614bd2259a9adc6ce2b040f9af1c6"
+      },
+      "delta": {
+        "file": "deltas/001.gmdelta",
+        "bytes": 912177,
+        "sha256": "6156bb61797a50d46da730d6fbfa7eb039cc5df0420cfe6163938c796577df4d"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "tex1/kit09_body.gfx",
+      "original": {
+        "bytes": 354816,
+        "sha256": "4c0c7dd35ec01d11705699720a19b34f3dc5830c4db58cd6d28d33eb0ee26526"
+      },
+      "patched": {
+        "bytes": 1403392,
+        "sha256": "7ae6e44977565f79067e597caa520aee034a7280fdc01c5280f4824ab961a8ff"
+      },
+      "delta": {
+        "file": "deltas/002.gmdelta",
+        "bytes": 620928,
+        "sha256": "91fc0300a6a30e389761d5c1f8719642c1ce0e7315f92d3ed8e74c450a9f6bea"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "tex1/kit09_body_nml.gfx",
+      "original": {
+        "bytes": 1399296,
+        "sha256": "7114d947a28b2505dd6305a6e4998aa871f009895cb23c58af77810390316a18"
+      },
+      "patched": {
+        "bytes": 5593600,
+        "sha256": "c703d33a23b50a530bb4250b4221157ff8df5da6fea57641352421bbe8c729d1"
+      },
+      "delta": {
+        "file": "deltas/003.gmdelta",
+        "bytes": 918131,
+        "sha256": "935c0840093f839b3ccebdf45c39bca2564243cbec0380e6a894abe417a4090e"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "eaf/kit09_base.skel",
+      "original": {
+        "bytes": 13488,
+        "sha256": "edd71654686f011c446c112dbc6f3bb16734b9e8a944374b4d361158cf27a6e8"
+      },
+      "patched": {
+        "bytes": 15104,
+        "sha256": "5c5f1519deae2740f192233177e490556edd3a0a7ae618a0259b386074e09ffa"
+      },
+      "delta": {
+        "file": "deltas/004.gmdelta",
+        "bytes": 9652,
+        "sha256": "ad7d19867e7982e89cf496449d8fc4a6cb25ad6b98ef9180861e038f0a968936"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/costume03_mask.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "296d9dc29b62a6507b61d702deb1d02727da515ace14217bee4fc86d1037c536"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "37b851e104f52022ecdcdd37e50d9e4f1481973174089a57fc6a58b7d94410cf"
+      },
+      "delta": {
+        "file": "deltas/005.gmdelta",
+        "bytes": 5202159,
+        "sha256": "3149f71f46494a9be31993e5851681b8868bf005ee0db79a838d5e1aa053b249"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "lua/game/param/yuremono/ym_kit09.lua",
+      "original": {
+        "bytes": 30015,
+        "sha256": "7457f98ea9804fbcde398fe7c8fc5c548ff084e04836b8853bbe3be70a4da5d4"
+      },
+      "patched": {
+        "bytes": 28919,
+        "sha256": "7c6113585389d6ea36337460258e56f0e47419428083c89274140aa70ea4f000"
+      },
+      "delta": {
+        "file": "deltas/006.gmdelta",
+        "bytes": 15449,
+        "sha256": "9c7b365d4608afa0032273878a2aaada4ec32404f98e00ede835a435095cbd66"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "lua/game/param/yuremono/ym_kit09_d_hr.lua",
+      "original": {
+        "bytes": 18192,
+        "sha256": "373111d3128a0b2ba48905da04fd407f8cc62646312851723792e87848225be0"
+      },
+      "patched": {
+        "bytes": 17096,
+        "sha256": "b832b4d7dabdcd2407d6ebc966a65e3b0071bebaa3b756b6f7c136acd695ac0a"
+      },
+      "delta": {
+        "file": "deltas/007.gmdelta",
+        "bytes": 10805,
+        "sha256": "c1282ba0a34494c3748f9cb6e7151491f173ac56d0abf1bc197b803e5dfc4619"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gfx1/kit10_base.gfx",
+      "original": {
+        "bytes": 632960,
+        "sha256": "94d50e4854443cb47c3aeb4e6b9e49f61727a937e1a8880b8b380558512de134"
+      },
+      "patched": {
+        "bytes": 1341824,
+        "sha256": "06845040593d37e629fb11f695d4b8a7751b0906281fd34ab68529896218c0b8"
+      },
+      "delta": {
+        "file": "deltas/008.gmdelta",
+        "bytes": 952650,
+        "sha256": "6462d02ac73a73b709af502b50532b6d82948519eb60feb1a3e254d6a284ed11"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "eaf/kit10_base.skel",
+      "original": {
+        "bytes": 13488,
+        "sha256": "edd71654686f011c446c112dbc6f3bb16734b9e8a944374b4d361158cf27a6e8"
+      },
+      "patched": {
+        "bytes": 15104,
+        "sha256": "5c5f1519deae2740f192233177e490556edd3a0a7ae618a0259b386074e09ffa"
+      },
+      "delta": {
+        "file": "deltas/009.gmdelta",
+        "bytes": 9652,
+        "sha256": "ad7d19867e7982e89cf496449d8fc4a6cb25ad6b98ef9180861e038f0a968936"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "eaf/kit10_base.anim",
+      "original": {
+        "bytes": 5088,
+        "sha256": "0f4f6e0cf82b121457d0eb3882caea7fc6461b7207e78f34fb531f2d348e0a93"
+      },
+      "patched": {
+        "bytes": 5152,
+        "sha256": "200d692ef58cdd33bb114bec2da2603866cb70e0fc58b834477c2cdc014071f0"
+      },
+      "delta": {
+        "file": "deltas/010.gmdelta",
+        "bytes": 438,
+        "sha256": "3642b8fc17ba6324dbd8ab3c53d2a59bcb02f9fae7e5ea9b1c21716b76efaf4b"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/k_kit09_tujyo.gnf",
+      "original": {
+        "bytes": 10240256,
+        "sha256": "b3709cc0bba0cf44930efd1614b35ed77a6ecc4d7ac59bed93946e8eae0aaf60"
+      },
+      "patched": {
+        "bytes": 10240256,
+        "sha256": "8cac1d1d1b4abf028b3d52cc4b971afbb9d7c580239caca43bb2a9486b0cccc9"
+      },
+      "delta": {
+        "file": "deltas/011.gmdelta",
+        "bytes": 3894691,
+        "sha256": "2c2e6d298a2ccb5817333f8df7b0ff34f90da2c04ceb7be72ae52ac5ca6484ec"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/k_kit09_odoroki.gnf",
+      "original": {
+        "bytes": 10240256,
+        "sha256": "c1ac2b0f8ac9129fd993cdd1638a970aa3d22a872691d01ac2fd9abc42fadafb"
+      },
+      "patched": {
+        "bytes": 10240256,
+        "sha256": "cbb895011c2554dc188679ebac5fb4c7bac90e138fff03bda40e6f86512cfc93"
+      },
+      "delta": {
+        "file": "deltas/012.gmdelta",
+        "bytes": 3959923,
+        "sha256": "81112af4275d40a7d2c1987a11b065cf1a19ea81835c7bdb633ef6cde25efa82"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/k_kit09_egao.gnf",
+      "original": {
+        "bytes": 10240256,
+        "sha256": "353578ce47dcd88af2ebb1c01cc169d7966310c45456f1d0e0e37efebe2d9244"
+      },
+      "patched": {
+        "bytes": 10240256,
+        "sha256": "59ea31604e3ada6bb155a46a7c6c25e36ccfc22452023e1249b006adc09f9419"
+      },
+      "delta": {
+        "file": "deltas/013.gmdelta",
+        "bytes": 4201889,
+        "sha256": "a2d3e52a8f51154071ea5dd5a3a19442e7073f325f27614855d0ecb441db970c"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/k_kit09_konwaku.gnf",
+      "original": {
+        "bytes": 10240256,
+        "sha256": "d8f6133c5281d44c7750bc522f379dfeac6975dff36b05a6c0f0c6d79b077ff5"
+      },
+      "patched": {
+        "bytes": 10240256,
+        "sha256": "ff740e479f365914e714ea2ce6adc28f27164dad1aa6c7952afa883b5a3c224d"
+      },
+      "delta": {
+        "file": "deltas/014.gmdelta",
+        "bytes": 4252011,
+        "sha256": "c4eb36eff6cc667aedf37c10c24026cd00a31778b84ed0dbb099f817db78d497"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/ep52_01c.gcd",
+      "original": {
+        "bytes": 4071904,
+        "sha256": "22b2b6016b7256418c8cb4764b02ab29ce2c388ede1f2051642df622719ba957"
+      },
+      "patched": {
+        "bytes": 4071904,
+        "sha256": "361f0d0bb92a1d91ab2a1541d475a4051f262ec132ece03f0097949302baada4"
+      },
+      "delta": {
+        "file": "deltas/015.gmdelta",
+        "bytes": 165916,
+        "sha256": "16534f84fefd2ade4dc645a7e783adcacdc441fb4f52b6300cc78ea56c0d312e"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/k_kit09_ikari.gnf",
+      "original": {
+        "bytes": 10240256,
+        "sha256": "b1868d224c00a107baad1770984c3c931b46973b59b310a24e6b30d0dcfe8a7b"
+      },
+      "patched": {
+        "bytes": 10240256,
+        "sha256": "a370d3484518343dde85c90c36924f72b5d8b808b6a395cb7dbc04e23909c71c"
+      },
+      "delta": {
+        "file": "deltas/016.gmdelta",
+        "bytes": 4148376,
+        "sha256": "7bf59bf90c1fbeee278479c66aa35293c35f46a37a036e7517e7ea32f4100437"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/costume01.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "1ed995ac421e0112e16b1b6105a6af4949c90647bf494a1a043627e82e4153e1"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "cdbad753cb5b6bc41fbdba5bcffd017e8115b8d4b8ac20f71578f8dbdca5e13b"
+      },
+      "delta": {
+        "file": "deltas/017.gmdelta",
+        "bytes": 5570798,
+        "sha256": "f1f88feead262a9bd59450ecfba415549706ceb53ed3c30b0e532e35bcbf6e8a"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/costume02_mask.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "3c56996dd896d0737890c35aaddc75f979b14e62821741ebe055cd941a857b5b"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "2508609e3089ee6eb00a3f86acd4a36e4e4171e90f9eea266199c0c8b0e22e65"
+      },
+      "delta": {
+        "file": "deltas/018.gmdelta",
+        "bytes": 7232235,
+        "sha256": "3f96cca7d23145dfcef5f725c425c0394451ed12771f929954dc1664883ce9b8"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/costume04_mask.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "24da98a3be5c49057a8dc8a0080c3016d0d262491a8d6e531e0a7abe3d9efdec"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "1b5595685d1b06b8953147a37f4647f0d80d67b81f0874c5a1450d71e3c72010"
+      },
+      "delta": {
+        "file": "deltas/019.gmdelta",
+        "bytes": 6415159,
+        "sha256": "6937f5b2c617b069b161ac6baf8ed37bb325c3fc40fcbbcd1d586e08867b740c"
+      }
+    },
+    {
+      "archive": "arc_0_ep_1_7.psarc",
+      "entry": "gcd/costume05_mask.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "cfead9c98ae496bf199eee57f4b1a193f672ee3a7ca799803c1e624e1616d05a"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "bb41f13f5c0a60f089a0836d97981845b01abbc5749a79cc993b83eac91a3a8e"
+      },
+      "delta": {
+        "file": "deltas/020.gmdelta",
+        "bytes": 7115057,
+        "sha256": "2946bd9f7f5601fb25f76c235ea12d57641ba5e92cb1b621a5016a67a7df225a"
+      }
+    },
+    {
+      "archive": "arc_1_ep_8_11.psarc",
+      "entry": "gcd/costume03.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "670b73b9c9a8336c4b0192d86646c217b5f3ed9455a8e525a600c7185b869e1d"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "45b4c5b60a5bfb01a52d8f5e3af1b8c59789f0c42c7b8fb0228d81a97eeb9f2d"
+      },
+      "delta": {
+        "file": "deltas/021.gmdelta",
+        "bytes": 9266370,
+        "sha256": "4116c5941e1ee8e607c5c7fc7ea383623fee1d060d7d9125a742543f84d9a320"
+      }
+    },
+    {
+      "archive": "arc_1_ep_8_11.psarc",
+      "entry": "lua/game/param/yuremono/ym_kit09_home.lua",
+      "original": {
+        "bytes": 30028,
+        "sha256": "de8b3022b0b8725b6f34d1aabd45012842344ea24520d5ed96bab2e86e3be006"
+      },
+      "patched": {
+        "bytes": 28932,
+        "sha256": "f49b7cf2e8d17637f49df8a862672f8641344b9b1b27da977b3482a925ff42b8"
+      },
+      "delta": {
+        "file": "deltas/022.gmdelta",
+        "bytes": 15469,
+        "sha256": "13cc1634cc0062a6a469c6da74275555acd62be062f53419a9c46e02b50edfe4"
+      }
+    },
+    {
+      "archive": "arc_1_ep_8_11.psarc",
+      "entry": "gcd/costume02.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "e163d1cb400b923654fdb7c84d9484bb0c10ef4a0b2fce2b78379f9259283be2"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "546b3e9f18b57c86c21b5b5fe1a1cb2731bb83132351f49e8e7ef4621469cfbe"
+      },
+      "delta": {
+        "file": "deltas/023.gmdelta",
+        "bytes": 4704223,
+        "sha256": "175c6a352178ae84fd7adcdf721b78c9cfd7cdb0b410ceb1cfd4ddc4e6d17a4b"
+      }
+    },
+    {
+      "archive": "arc_2_ep_12_30.psarc",
+      "entry": "lua/game/param/yuremono/ym_kit09_home2.lua",
+      "original": {
+        "bytes": 30985,
+        "sha256": "4c451f57234d2787d4fa5cf4ded871a811c61c9d70cd3afbfe972ca1a40db6ae"
+      },
+      "patched": {
+        "bytes": 29901,
+        "sha256": "02b4d7f5c7a124345ac4e946deec372024058bb999a7949f0d51404e02b9e40c"
+      },
+      "delta": {
+        "file": "deltas/024.gmdelta",
+        "bytes": 15784,
+        "sha256": "3390d4fc46a59a7665b36fc24903a95d64e723965c5efccbb95f42afe4633f9d"
+      }
+    },
+    {
+      "archive": "arc_2_ep_12_30.psarc",
+      "entry": "gcd/costume04.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "9254891875995d5c09ff76501ea856336203ff9768cf6f462e41ccd1d11eb644"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "7deb083989baa7c8403ddb6cf544a9f1ce17c47be12177614ed7006382a34311"
+      },
+      "delta": {
+        "file": "deltas/025.gmdelta",
+        "bytes": 4910434,
+        "sha256": "2e69baf4ce76775b36228d5eb815a4ae37c053be4cfc3c326a0bb32e212ba1d4"
+      }
+    },
+    {
+      "archive": "arc_2_ep_12_30.psarc",
+      "entry": "gcd/costume05.gnf",
+      "original": {
+        "bytes": 1089792,
+        "sha256": "67363c988745b86b6f30e5576fd3e6fa52da6e6701d5be8ad43911221756bf12"
+      },
+      "patched": {
+        "bytes": 17432832,
+        "sha256": "604d794d565149412762b91dc02c36be9ba5ac8679811552f5da6ec812e574fd"
+      },
+      "delta": {
+        "file": "deltas/026.gmdelta",
+        "bytes": 5698753,
+        "sha256": "16cd7a1cf5257f9fd8a08a81c371a5e54137d12d62036a65962d030e80cf3854"
+      }
+    },
+    {
+      "archive": "arc_0_ep_0_0.psarc",
+      "entry": "tex1/_bpdirlist.csv",
+      "original": {
+        "bytes": 44297,
+        "sha256": "50de8c0e660afc7c1670fc8969d0163080bee00db9b7981c7eac72896e0f4dd4"
+      },
+      "patched": {
+        "bytes": 44298,
+        "sha256": "b62b9e4bc18b670719011334f50c2d28aa3eeaf9f97fab7dbd8631ed28ee5d3f"
+      },
+      "delta": {
+        "file": "deltas/027.gmdelta",
+        "bytes": 3745,
+        "sha256": "7c3bd89d6f7b659018a65c02a776d46081ab146afde58053afb4c89477767821"
+      }
+    },
+    {
+      "archive": "arc_0_ep_0_0.psarc",
+      "entry": "gfx1/_bpdirlist.csv",
+      "original": {
+        "bytes": 6901,
+        "sha256": "ddfd25194467e497fa78553ce02282bb7c53a0fd26e09012aabd2866cf2750c6"
+      },
+      "patched": {
+        "bytes": 6903,
+        "sha256": "e792a0979847e0b78b089f382a1bb23ecd3eb218a7efa6543aaded377da6d915"
+      },
+      "delta": {
+        "file": "deltas/028.gmdelta",
+        "bytes": 1413,
+        "sha256": "ebacf0b69c53b9d6bd24d7a95f7c31b18c2a4fadb13df3aab3f36cd1a9f5203b"
+      }
+    },
+    {
+      "archive": "arc_3_ep_31_31.psarc",
+      "entry": "bp/gallery/gallery_character_kat_011_thumb.gnf",
+      "original": {
+        "bytes": 1474816,
+        "sha256": "a804dc3a309c70da6e3bef78e28928696e501329e14c123fd9f5805a0a4d96e3"
+      },
+      "patched": {
+        "bytes": 1474816,
+        "sha256": "1e0765111ca0ddccbde4fedd149b2dd5e7ae2ad5e87a3257b3993154811e7c50"
+      },
+      "delta": {
+        "file": "deltas/029.gmdelta",
+        "bytes": 327617,
+        "sha256": "8db930dfaf2d397c0fea71e7e5aebcf4d4cbd9b394c8006616538479afa3b6be"
+      }
+    },
+    {
+      "archive": "arc_3_ep_31_31.psarc",
+      "entry": "bp/gallery/gallery_character_kat_012_thumb.gnf",
+      "original": {
+        "bytes": 1474816,
+        "sha256": "d9afe7b43fbdf3ac2076c632217f2416d4372c7b5b2e1488dd7523da36cd8cfe"
+      },
+      "patched": {
+        "bytes": 1474816,
+        "sha256": "51405c8465ae1101af64f1e9bb8747a818c6352823510945bb49859d6b73fe72"
+      },
+      "delta": {
+        "file": "deltas/030.gmdelta",
+        "bytes": 337978,
+        "sha256": "dd2403b12d173fcb8e3f4b3406128e8ab78035ae4ad60f1039d2e769a8dc1be0"
+      }
+    },
+    {
+      "archive": "arc_3_ep_31_31.psarc",
+      "entry": "bp/gallery/gallery_character_kat_017_thumb.gnf",
+      "original": {
+        "bytes": 1219072,
+        "sha256": "c1afeada0e92e3c09833ee7c460b5c59454b179b7013178a0871740bed92f995"
+      },
+      "patched": {
+        "bytes": 1219072,
+        "sha256": "ed3bbcdad38647eb6a74a200296ffe494f76fe48f0dd0a1edce57ccd9eebba80"
+      },
+      "delta": {
+        "file": "deltas/031.gmdelta",
+        "bytes": 176509,
+        "sha256": "d20019c151722b53a632fbc23b363c394d58cad15c2cd9d0bc9372da3558f0b9"
+      }
+    },
+    {
+      "archive": "arc_3_ep_31_31.psarc",
+      "entry": "bp/gallery/gallery_character_kat_011.gnf",
+      "original": {
+        "bytes": 101952256,
+        "sha256": "1ae68878183ececa89fb6c2aea195dcd90b615e041111fb21531529a6309f67f"
+      },
+      "patched": {
+        "bytes": 101952256,
+        "sha256": "44419d5c7db3fa6da84962b9c3370e0c5a6c633742be5f4af5626cc62564bb3d"
+      },
+      "delta": {
+        "file": "deltas/032.gmdelta",
+        "bytes": 9889219,
+        "sha256": "6c2401fe93e59187e2781dd1459fd1d01cdff7dde5ca0e9f42422b02aecf897d"
+      }
+    },
+    {
+      "archive": "arc_3_ep_31_31.psarc",
+      "entry": "bp/gallery/gallery_character_kat_012.gnf",
+      "original": {
+        "bytes": 25536256,
+        "sha256": "d633e3e8f0ccc5bcd6817a8deec486f79c6c8508353bbe2882d19c639ffa52d1"
+      },
+      "patched": {
+        "bytes": 25536256,
+        "sha256": "857e4e0ce757c53c997a050c8443575f31c4083555852320f47362055a244df2"
+      },
+      "delta": {
+        "file": "deltas/033.gmdelta",
+        "bytes": 3931954,
+        "sha256": "3a32a4292c64ac168a3f96d62550fad82f7f844e90745e6294f96c2cf32e43cc"
+      }
+    },
+    {
+      "archive": "arc_3_ep_31_31.psarc",
+      "entry": "bp/gallery/gallery_character_kat_017.gnf",
+      "original": {
+        "bytes": 23040256,
+        "sha256": "ea2656e54acef7dfd7781328dbe12148a4f0916e2eed0e68feb0de1283a8d010"
+      },
+      "patched": {
+        "bytes": 23040256,
+        "sha256": "3cc4f2a813315f4d4a25caffe2c9801318f5902bbaac1ccc4a27e1ea098eafd4"
+      },
+      "delta": {
+        "file": "deltas/034.gmdelta",
+        "bytes": 2352123,
+        "sha256": "b3c9cd3878be94fbac04170016ca3f428a40027497061bbe7d4bf926d3a92ae5"
+      }
+    }
+  ]
+}
