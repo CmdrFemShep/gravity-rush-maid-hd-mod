@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.exe
+local-settings.json
+receipt.json
+build/
+dist/
+backups/
+user/
+savedata/
