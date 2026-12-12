@@ -8,7 +8,7 @@ A custom maid outfit for Kat, matching maid artwork, and sharper costume selecti
 
 ## Why I made this
 
-I made the HD portrait mod after designing the custom maid outfit and creating its matching images. Once the new maid portrait was in the outfit picker, the resolution difference was obvious: the older costume selection pictures looked much softer. They did not seem to have received the same remaster treatment as the other images and artwork in the game. That led me to improve the other outfit selection portraits too, so the whole screen would look more consistent.
+I made the maid outfit mod to learn modding in these games and becuase Kat is cute. I made the HD portrait mod after designing the custom maid outfit and creating its matching images. Once the new maid portrait was in the outfit picker, the resolution difference was obvious: the older costume selection pictures looked much more pixelated. They did not seem to have received the same remaster treatment as the other images and artwork in the game. That led me to improve the other outfit selection portraits too, so the whole screen would look more consistent.
 
 ## Included
 
